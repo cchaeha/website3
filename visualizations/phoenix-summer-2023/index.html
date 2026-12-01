@@ -35,20 +35,21 @@
           <p>Six Arizona cities · June-August 2023</p>
         </header>
         <figure class="viz-player">
-          <video id="replay" controls muted playsinline loop preload="metadata" poster="poster.webp?v=20261122-tempkey" width="1600" height="900" aria-label="Phoenix-area police calls in summer 2023" aria-describedby="replay-caption">
-            <source src="replay.mp4?v=20261122-tempkey" type="video/mp4">
-            <a href="replay.mp4?v=20261122-tempkey">Watch the visualization</a>.
+          <video id="replay" controls muted playsinline loop preload="metadata" poster="poster.webp?v=20261201-stations" width="1600" height="900" aria-label="Phoenix-area police calls in summer 2023" aria-describedby="replay-caption">
+            <source src="replay.mp4?v=20261201-stations" type="video/mp4">
+            <a href="replay.mp4?v=20261201-stations">Watch the visualization</a>.
           </video>
-          <div class="viz-tools"><a class="button" href="replay.mp4?v=20261122-tempkey" target="_blank" rel="noopener">Open video</a></div>
+          <div class="viz-tools"><a class="button" href="replay.mp4?v=20261201-stations" target="_blank" rel="noopener">Open video</a></div>
           <figcaption id="replay-caption" class="viz-caption">
-            <p>Follow daily maximum temperature at Phoenix Sky Harbor and police calls in Phoenix, Mesa, Tempe, Chandler, Glendale and Gilbert.</p>
+            <p>Follow daily station temperatures and police calls in Phoenix, Mesa, Tempe, Chandler, Glendale and Gilbert.</p>
             <ul>
               <li><strong>Cards and call traces:</strong> counts over the preceding seven days, expressed as a multiple of the spring 2023 average. Raw counts appear underneath the headline multiples.</li>
               <li><strong>Map:</strong> calls reporting a death over the preceding 14 days in each city, relative to its spring average. Its time window differs from the seven-day cards and traces.</li>
-              <li><strong>Temperature:</strong> the daily high at Sky Harbor. Each tile is one day; the outlined tile is the date shown above. The key and large °F number use the same five temperature ranges. The highlighted interval marks the run of days at or above 110°F.</li>
+              <li><strong>Local station highs:</strong> the five rows and numbered map markers use the ASOS observations used in the study: 1 Sky Harbor (Phoenix and Tempe), 2 Falcon Field (Mesa), 3 Chandler Municipal, 4 Glendale Municipal, and 5 Phoenix–Mesa Gateway (Gilbert). Values are daily maxima of reported observations, in °F. A dash means unavailable; missing values are not filled.</li>
+              <li><strong>Sky Harbor reference:</strong> the colored strip uses official daily highs, which can differ from ASOS-derived maxima. Each tile is one day; the outlined tile is the current date. The 31-day interval at or above 110°F applies to Sky Harbor’s official series.</li>
             </ul>
             <p>These are police call records, not a count of heat deaths. They do not identify the cause of death or check-ins that occurred without a police call.</p>
-            <p class="viz-sources">Data: the six cities’ public police-dispatch records and the Sky Harbor temperature series used in the presentation. Descriptive event replay; study in preparation. Visualization: HUM.Lab.</p>
+            <p class="viz-sources">Data: the six cities’ public police-dispatch records; Iowa Environmental Mesonet ASOS observations for the five study stations; NOAA RCC-ACIS for official Sky Harbor daily highs. Descriptive event replay; study in preparation. Visualization: HUM.Lab.</p>
           </figcaption>
         </figure>
       </div>
