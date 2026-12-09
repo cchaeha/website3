@@ -7,7 +7,9 @@ Repo = www.humlab.co (GitHub Pages, cchaeha/website3, branch main). Static HTML,
 Pixelarity "Formula" template. No build step: push to main = deploy.
 
 ## In flight — do not finalize without taking ownership
-- (none — everything through the ASU transition + colorway update is pushed)
+- claude (Dec 9, branch claude/nyc-heatwave-page-20261209, NOT pushed): redesigned /visualizations/nyc-heatwave/ as the companion
+  page for the HUM.Lab-only heat-wave video (deck look, 32 s). Built by design-animations scripts/build_site_nyc_heatwave.py
+  (numbers asserted there); scoped .viz-page-deck block in visualizations.css; noindex kept. Awaiting Chris before merge/push.
 - External (Chris, not an agent): Benzamin redesign proposal — needs §02 rewritten
   for the right lab (it analyzes ASU's Humanities Lab program, not HUM.Lab), a
   humlab.co-vs-asu.edu domain decision, and a configuration pick.
