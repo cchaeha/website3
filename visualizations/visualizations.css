@@ -171,4 +171,40 @@
 @media(max-width:600px){.deck-minis{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.deck-mini-key{grid-column:span 2}
  .deck-mini{padding:.6rem .55rem .3rem}.deck-mini figcaption{display:block;min-height:3.9em}.deck-mini figcaption span{display:block;margin-top:.2rem}}
 @media(max-width:420px){.deck-cards{grid-template-columns:1fr}}
+.deck-meta{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 0 1.5rem}
+.deck-posted{margin:0;font-size:.9375rem;color:var(--viz-muted)}
+.viz-page-deck .deck-theme{font-family:'DM Mono',ui-monospace,Menlo,monospace;font-size:.8125rem;font-weight:500;letter-spacing:.08em;
+ text-transform:uppercase;color:var(--viz-ink);background:transparent;border:1px solid var(--viz-rule);border-radius:999px;
+ padding:.45rem 1rem;height:auto;line-height:1.2;box-shadow:none;cursor:pointer}
+.viz-page-deck .deck-theme,.viz-page-deck .deck-theme:hover,.viz-page-deck .deck-theme:active{color:var(--viz-ink)!important;box-shadow:none!important;background:transparent!important;transition:border-color .2s}   /* the template forces grey/red button colours */
+.viz-page-deck .deck-theme:hover{border-color:var(--viz-ink)}
+/* dark option (Chris, 10 Dec): html.hw-dark, set by the switch; same palette as the site's other dark replays */
+.hw-dark{color-scheme:dark}
+.hw-dark .viz-page-deck{--viz-bg:#11171B;--viz-ink:#EEF2F3;--viz-copy:#BCC7CE;--viz-muted:#93A5B0;--viz-rule:#34434D;
+ --deck-navy:#9CC3EE;--deck-card:#1A2228;--deck-cardline:#2C3A43}
+.hw-dark .viz-page-deck #page-wrapper{background:#11171B}
+.hw-dark .viz-page-deck #header{background:rgba(17,23,27,.92)}
+.hw-dark .viz-page-deck #header nav ul li a[href="#menu"]:before{filter:brightness(2)}
+.hw-dark .viz-page-deck #menu{background:#162129}
+.hw-dark .viz-page-deck #footer{background:#0D1216}
+.hw-dark .viz-page-deck a{border-bottom-color:#7C919D}
+.hw-dark .viz-page-deck .deck-card{box-shadow:none}
+.hw-dark .viz-page-deck .deck-card.heat .v,.hw-dark .viz-page-deck .deck-card.heat .sub{color:#1E140B}
+.hw-dark .viz-page-deck .deck-player video{box-shadow:0 0 0 1px #2C3A43}
+.hw-dark .viz-page-deck .hw-tip{background:#1A2228;box-shadow:0 12px 28px rgba(0,0,0,.45)}
+.hw-dark .viz-page-deck #hw-curve:focus-visible,.hw-dark .viz-page-deck #hw-days:focus-visible{outline-color:#FF8A65}
+.hw-dark .viz-page-deck .deck-chart text.keep{fill:#1E140B}
+.hw-dark .viz-page-deck svg :not(text)[fill="#1E140B"]{fill:#EEF2F3}
+.hw-dark .viz-page-deck svg :not(text)[fill="#7A7064"]{fill:#9FB0BA}
+.hw-dark .viz-page-deck svg :not(text)[fill="#A69C8E"]{fill:#71838E}
+.hw-dark .viz-page-deck svg :not(text)[fill="#0A1E36"]{fill:#9CC3EE}
+.hw-dark .viz-page-deck svg :not(text)[fill="rgba(10,30,54,.18)"]{fill:rgba(156,195,238,.24)}
+.hw-dark .viz-page-deck svg :not(text)[fill="rgba(30,20,11,.06)"]{fill:rgba(255,255,255,.06)}
+.hw-dark .viz-page-deck svg [stroke="#1E140B"]{stroke:#EEF2F3}
+.hw-dark .viz-page-deck svg [stroke="#A69C8E"]{stroke:#4A5A65}
+.hw-dark .viz-page-deck svg [stroke="#EEE6D8"]{stroke:#25313A}
+.hw-dark .viz-page-deck svg [stroke="#0A1E36"]{stroke:#9CC3EE}
+.hw-dark .viz-page-deck svg [stroke="#FFFFFF"]{stroke:#1A2228}
+.hw-dark .viz-page-deck svg [stroke="#FFFCF6"]{stroke:#11171B}
+.hw-dark .viz-page-deck svg [stroke="#F6F0E5"]{stroke:#11171B}
 /* nyc-heatwave deck page: end */
