@@ -190,7 +190,7 @@
 .hw-dark .viz-page-deck a{border-bottom-color:#7C919D}
 .hw-dark .viz-page-deck .deck-card{box-shadow:none}
 .hw-dark .viz-page-deck .deck-card.heat .v,.hw-dark .viz-page-deck .deck-card.heat .sub{color:#1E140B}
-.hw-dark .viz-page-deck .deck-player video{box-shadow:0 0 0 1px #2C3A43}
+.hw-dark .viz-page-deck .deck-player video{background:#11171B;box-shadow:0 0 0 1px #2C3A43}
 .hw-dark .viz-page-deck .hw-tip{background:#1A2228;box-shadow:0 12px 28px rgba(0,0,0,.45)}
 .hw-dark .viz-page-deck #hw-curve:focus-visible,.hw-dark .viz-page-deck #hw-days:focus-visible{outline-color:#FF8A65}
 .hw-dark .viz-page-deck .deck-chart text.keep{fill:#1E140B}
