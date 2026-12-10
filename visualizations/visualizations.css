@@ -102,6 +102,19 @@
 .deck-note{font-size:.9375rem;line-height:1.6;color:var(--viz-muted);margin:.75rem 0 0;max-width:46rem}
 .deck-section{margin-top:4.5rem;padding-top:2rem;border-top:1px solid var(--viz-rule)}
 .deck-section h2{font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.12;margin:0 0 1rem;max-width:44rem}
+.deck-section h3{font-family:'Clash Display',Geist,sans-serif;font-weight:600;font-size:1.5rem;color:var(--viz-ink);margin:3rem 0 .75rem;letter-spacing:-.01em;text-transform:none}
+.deck-minis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0 0}
+.deck-mini{margin:0;background:var(--deck-card);border:1px solid var(--deck-cardline);border-radius:16px;padding:.8rem .8rem .4rem}
+.deck-mini figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;margin:0 0 .3rem;min-height:2.6em;line-height:1.25}
+.deck-mini figcaption b{font-weight:600;font-size:.9375rem;line-height:1.25;color:var(--viz-ink)}
+.deck-mini figcaption span{font-family:'DM Mono',ui-monospace,Menlo,monospace;font-size:.8125rem;color:var(--deck-navy);white-space:nowrap}
+.deck-mini-chart{display:block;width:100%;height:auto}
+.deck-mini-chart .m{font-family:'DM Mono',ui-monospace,Menlo,monospace;fill:var(--viz-ink)}
+.deck-mini-key{background:transparent;border-style:dashed;grid-column:span 2;padding:1rem 1.1rem}
+.deck-mini-key p{font-size:.9375rem;line-height:1.55;color:var(--viz-muted);margin:0 0 .4rem}
+.deck-mini-key b{color:var(--viz-ink);font-weight:600}
+.deck-minis+.deck-note{margin-top:1rem}
+.deck-section .deck-note+p{margin-top:2rem}
 .deck-section p,.deck-section li{font-size:1.0625rem;line-height:1.65;color:var(--viz-copy)}
 .deck-section>p{max-width:46rem}
 .deck-section ul{margin:0;padding-left:1.1rem}
@@ -129,6 +142,8 @@
 .deck-sources{margin-top:4.5rem;padding-top:1.5rem;border-top:1px solid var(--viz-rule);font-size:.9375rem;line-height:1.65;color:var(--viz-muted)}
 @media(max-width:900px){
  .deck-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .deck-minis{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .deck-mini-key{grid-column:span 3}
  .deck-caption,.deck-two{display:block}
  .deck-caption>.deck-eyebrow{margin-bottom:.75rem}
 }
@@ -140,5 +155,7 @@
  .deck-section{margin-top:3rem}
  .deck-card{padding:1.1rem 1.1rem 1.2rem;border-radius:18px}
 }
+@media(max-width:600px){.deck-minis{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.deck-mini-key{grid-column:span 2}
+ .deck-mini{padding:.6rem .55rem .3rem}.deck-mini figcaption{display:block;min-height:3.9em}.deck-mini figcaption span{display:block;margin-top:.2rem}}
 @media(max-width:420px){.deck-cards{grid-template-columns:1fr}}
 /* nyc-heatwave deck page: end */
