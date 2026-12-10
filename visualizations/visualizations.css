@@ -121,6 +121,7 @@
 .deck-card.heat .deck-eyebrow{color:rgba(30,20,11,.72)}
 .deck-card.held .v{color:var(--deck-held)}
 .deck-figure{margin:1.75rem 0 0}
+.deck-figure+p{margin-top:2rem}
 .deck-chart{display:block;width:100%;height:auto}
 .deck-chart .m{font-family:'DM Mono',ui-monospace,Menlo,monospace;fill:var(--viz-ink)}
 .deck-chart .s{font-family:Geist,'Helvetica Neue',Arial,sans-serif;fill:var(--viz-ink)}
@@ -134,6 +135,8 @@
 @media(max-width:700px){
  .deck-figure{overflow-x:auto}
  .deck-figure .deck-chart{min-width:680px}
+ .deck-scroll-end{direction:rtl}  /* phones open the curve at its hot end */
+ .deck-scroll-end>*{direction:ltr}
  .deck-section{margin-top:3rem}
  .deck-card{padding:1.1rem 1.1rem 1.2rem;border-radius:18px}
 }
