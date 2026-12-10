@@ -113,6 +113,17 @@
 .deck-mini-key{background:transparent;border-style:dashed;grid-column:span 2;padding:1rem 1.1rem}
 .deck-mini-key p{font-size:.9375rem;line-height:1.55;color:var(--viz-muted);margin:0 0 .4rem}
 .deck-mini-key b{color:var(--viz-ink);font-weight:600}
+#hw-curve,#hw-days,.deck-mini-chart[data-type]{cursor:crosshair;-webkit-tap-highlight-color:transparent}
+#hw-curve:focus-visible,#hw-days:focus-visible{outline:2px solid #BE3D17;outline-offset:6px;border-radius:6px}
+#hw-curve.hw-moved .hw-static,.deck-mini-chart.hw-moved .hw-static{opacity:.25}
+.hw-days-fig{position:relative}
+.hw-tip{position:absolute;z-index:5;width:18rem;max-width:calc(100vw - 3rem);background:#FFFFFF;border:1px solid var(--deck-cardline);border-radius:14px;
+ padding:.8rem 1rem;box-shadow:0 12px 28px rgba(70,45,20,.14);pointer-events:none}
+.hw-tip p{margin:0;font-size:.9375rem;line-height:1.45;color:var(--viz-copy)}
+.hw-tip .hw-tip-h{font-weight:600;color:var(--viz-ink);margin-bottom:.3rem}
+.hw-tip .hw-tip-h span{font-family:'DM Mono',ui-monospace,Menlo,monospace;font-size:.75rem;font-weight:500;letter-spacing:.08em;
+ text-transform:uppercase;color:#FFFFFF;background:#BE3D17;border-radius:6px;padding:.1rem .4rem;margin-left:.35rem;vertical-align:.1em;white-space:nowrap}
+.hw-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .deck-minis+.deck-note{margin-top:1rem}
 .deck-section .deck-note+p{margin-top:2rem}
 .deck-section p,.deck-section li{font-size:1.0625rem;line-height:1.65;color:var(--viz-copy)}
@@ -150,6 +161,7 @@
 @media(max-width:700px){
  .deck-figure{overflow-x:auto}
  .deck-figure .deck-chart{min-width:680px}
+ .deck-figure figcaption{position:sticky;left:0;max-width:calc(100vw - 3rem)}  /* caption stays in view when the chart scrolls sideways */
  .deck-scroll-end{direction:rtl}  /* phones open the curve at its hot end */
  .deck-scroll-end>*{direction:ltr}
  .deck-section{margin-top:3rem}
