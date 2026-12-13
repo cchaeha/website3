@@ -1,4 +1,4 @@
-// Interaction for two charts on www.humlab.co/visualizations/nyc-heatwave/ (copied there as charts.js by
+// Interaction for the response comparison and charts on www.humlab.co/visualizations/nyc-heatwave/ (copied there as charts.js by
 // scripts/build_site_nyc_heatwave.py). Plain JavaScript, no library. The static SVGs are complete without it.
 //   1. Temperature curve (#hw-curve): hover, tap or arrow keys pick a temperature; the readout shows the change in calls
 //      and its 95% CI, and the 18 call-type panels (.deck-mini-chart) move to the same temperature.
@@ -7,6 +7,17 @@
 (() => {
   'use strict';
   const D = JSON.parse(document.getElementById('hw-data').textContent);
+  // The per-call results have one heat contrast, independent of the temperature slider.
+  const picker = document.getElementById('call-type');
+  const outcomes = document.querySelectorAll('#type-results .type-result');
+  function showOutcome() {
+    outcomes.forEach((row, index) => { row.hidden = index !== picker.selectedIndex; });
+  }
+  picker.value = 'Cardiac Arrest';
+  picker.addEventListener('change', showOutcome);
+  showOutcome();
+  picker.parentElement.hidden = false;
+
   const NS = 'http://www.w3.org/2000/svg';
   const MINUS = '−';
   const live = document.getElementById('hw-live');
