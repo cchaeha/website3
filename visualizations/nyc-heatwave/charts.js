@@ -40,7 +40,9 @@
   const snap = t => Math.min(C.t1, Math.max(C.t0, Math.round(t / C.step) * C.step));
   const cur = curve.querySelector('.hw-cur');
   const read = curve.querySelectorAll('.hw-read text');
+  const total = document.getElementById('daily-total');
   const minis = [...document.querySelectorAll('.deck-mini-chart[data-type]')].map(svg => ({
+    daily: svg.closest('figure').querySelector('.hw-daily'),
     svg, type: svg.dataset.type, g: svg.querySelector('.hw-cur'),
     val: document.querySelector(`.hw-val[data-type="${CSS.escape(svg.dataset.type)}"]`)
   }));
@@ -56,17 +58,28 @@
     read[0].textContent = `At ${tLabel(tNow)} °C (${degF(tNow)} °F)`;
     read[1].textContent = `${signed(p, 1)}% calls`;
     read[2].textContent = `95% CI ${signed(lo, 1)}% to ${signed(hi, 1)}%`;
+    const count = round((s.rr[i] - 1) * s.mean, 0);
+    const direction = count > 0 ? 'more' : 'fewer';
+    total.textContent = tNow === 20
+      ? '20 °C is the reference temperature. The difference is zero calls per day.'
+      : `At ${tLabel(tNow)} °C versus 20 °C, about ${Math.abs(count)} ${direction} calls per day.`;
     curve.classList.toggle('hw-moved', tNow !== C.tDefault);
     for (const m of minis) {
       const v = pct(C.types[m.type].rr[i]);
-      const w = round(v, 0);
-      m.val.textContent = `${w === 0 ? '±0' : signed(v, 0)}% at ${tLabel(tNow)} °C`;
+      const delta = (C.types[m.type].rr[i] - 1) * C.types[m.type].mean;
+      const digits = Math.abs(delta) < 1 ? 1 : 0;
+      const amount = round(delta, digits);
+      const unit = Math.abs(amount) === 1 ? 'call' : 'calls';
+      m.daily.textContent = amount === 0 ? '≈0 calls/day' : `≈${signed(delta, digits)} ${unit}/day`;
+      const precision = Math.abs(v) < 0.5 ? 1 : 0;
+      const w = round(v, precision);
+      m.val.textContent = `${w === 0 ? '±0' : signed(v, precision)}% at ${tLabel(tNow)} °C`;
       m.g.setAttribute('visibility', 'visible');
       m.g.querySelector('line').setAttribute('x1', mx(tNow)); m.g.querySelector('line').setAttribute('x2', mx(tNow));
       m.g.querySelector('circle').setAttribute('cx', mx(tNow)); m.g.querySelector('circle').setAttribute('cy', my(v));
       m.svg.classList.toggle('hw-moved', tNow !== C.tDefault);
     }
-    if (announce && live) live.textContent = `${read[0].textContent}: ${read[1].textContent}, ${read[2].textContent}.`;
+    if (announce && live) live.textContent = `${read[0].textContent}: ${read[1].textContent}, ${read[2].textContent}. ${total.textContent}`;
   }
 
   function bindCurve(svg, toT) {
