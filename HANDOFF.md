@@ -7,7 +7,7 @@ Repo = www.humlab.co (GitHub Pages, cchaeha/website3, branch main). Static HTML,
 Pixelarity "Formula" template. No build step: push to main = deploy.
 
 ## In flight — do not finalize without taking ownership
-- (none — NYC heat-wave companion page pushed 2026-12-10)
+- (none)
 - External (Chris, not an agent): Benzamin redesign proposal — needs §02 rewritten
   for the right lab (it analyzes ASU's Humanities Lab program, not HUM.Lab), a
   humlab.co-vs-asu.edu domain decision, and a configuration pick.
@@ -19,14 +19,14 @@ Pixelarity "Formula" template. No build step: push to main = deploy.
   banner.mp4/webm, tucson2.jpeg, image1.jpg) bloats the repo; safe to delete.
 
 ## Last sessions (newest first, max 5)
-- codex: 2026-12-14 - Set the NYC replay date and publication metadata to 14 December 2026. Builder 37f490f.
-- codex: 2026-12-14 - NYC heat wave now pairs heat and precipitation in Figure 1, shows daily call equivalents on the curves, and moves methods to a footnote. Builder 8a485d7 on claude/webpages-20261208.
-- codex: 2026-12-12 - Compact two-line key and 24-hour note under the NYC replay title in both videos. Smaller closing count. Builder 6edd670 on claude/webpages-20261208.
-- codex: 2026-12-12 - Enlarged the NYC replay key and added daily held counts to both films. The response section pairs Figure 1B stages with a separate Figure 2 selector for 18 call types. Builder 278766d on claude/webpages-20261208.
-- codex: 2026-12-10 - Clarified the temperature note on the NYC heat-wave page. The hourly replay gives all 170 study ZIP codes equal weight, and the 12-year call-volume curve weights their temperatures by population. Page builder commit 446344f.
+- codex: 2026-12-15 - Chris selected Marathon Sunday and the July 2013 heat wave for the Visualizations tab. Ida and Phoenix remain unlisted. Dark Marathon web edition and page builder in design-animations commit 632cb40.
+- codex: 2026-12-15 - Added the Visualizations tab and a four-entry gallery in local preview. Enlarged the Marathon replay, rendered a dark web version and tinted the calendar captions. Original LinkedIn MP4 unchanged. No push.
+- codex: 2026-12-15 - The Marathon preview opens the map key and race years by default. The dark calendar switches between all calls and eight call types. All 3,294 values checked against hourly data. Local only.
+- codex: 2026-12-15 - Softened the Marathon page to slate, warm ivory and muted blue and terracotta. Calendar values, thresholds and replay unchanged. Local only.
+- codex: 2026-12-15 - Restored the interactive Figure 5a calendar below the Marathon replay. Supporting results expand on demand. All 366 dates checked at five widths. Rebuild with the same design-animations script. Local only.
 
 ## Standing rules (binding for both agents)
-- Each visualization is a separate unlisted page (Chris, Nov 30). Do not create a shared gallery/index at /visualizations/ or link to the collection or other replays from an individual page. Keep replay URLs out of public navigation and sitemaps; retain noindex metadata. Direct URLs remain readable without authentication. Page builders enforce this via EMSNYC presentations/visualization_access_20261130/isolate.py.
+- Chris requested a Visualizations tab on Dec 15. The main navigation links to visualizations.html, where replay links are listed explicitly. Keep each replay on its existing URL with noindex and no cross-links between replays. Keep visualizations/index.html absent so the existing builders can run.
 - Replay-specific page styles stay in visualizations/visualizations.css; keep changes scoped to this collection.
 - Keep the Phoenix-area replay's original cream background, dark ink and orange/ochre palettes. Show all five study ASOS stations; the official Sky Harbor series is a separately labeled reference. Current recipe: EMSNYC presentations/phoenix_stations_20261201/.
 - team.html and work.html carry their OWN inline <style> blocks. Any sitewide

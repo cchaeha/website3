@@ -269,3 +269,238 @@
 .hw-dark .viz-page-deck svg [stroke="#FFFCF6"]{stroke:#11171B}
 .hw-dark .viz-page-deck svg [stroke="#F6F0E5"]{stroke:#11171B}
 /* nyc-heatwave deck page: end */
+
+/* nyc-marathon: start */
+.nyc-marathon {--navy:#182632;--blue:#315876;--ink:#1d2b35;--paper:#f1efe9;--grey:#515b60;--rule:#cdd0cf;--gold:#e7bc86;--hot:#9c402b;--grid-gap:3px;color:var(--ink);background:var(--paper);font:18px/1.46 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0}
+.nyc-marathon * {box-sizing:border-box}
+.nyc-marathon [hidden] {display:none!important}
+.nyc-marathon .wrap {width:min(1190px,90%);margin-inline:auto}
+.nyc-marathon h1, .nyc-marathon h2, .nyc-marathon h3, .nyc-marathon p, .nyc-marathon figure {margin:0}
+.nyc-marathon h1, .nyc-marathon h2, .nyc-marathon h3, .nyc-marathon summary {font-weight:750;line-height:1.04;letter-spacing:-.04em}
+.nyc-marathon h1 {font-size:clamp(35px,4.35vw,59px);line-height:1;letter-spacing:-.055em;margin-top:9px}
+.nyc-marathon h2 {font-size:clamp(40px,4.9vw,68px);letter-spacing:-.055em}
+.nyc-marathon h3 {font-size:21px}
+.nyc-marathon a {color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+.nyc-marathon p {text-wrap:pretty}
+.nyc-marathon button {border:0;font:inherit;cursor:pointer;color:inherit;background:none;padding:0;touch-action:manipulation}
+.nyc-marathon :focus-visible {outline:3px solid currentColor;outline-offset:4px}
+.nyc-marathon header, .nyc-marathon nav {display:flex;align-items:center;justify-content:space-between}
+.nyc-marathon header {padding-block:17px}
+.nyc-marathon .mark {display:block;height:39px}
+.nyc-marathon nav {gap:34px;font-size:16px;font-weight:600}
+.nyc-marathon nav a {text-decoration:none}
+.nyc-marathon nav a:hover {text-decoration:underline;color:var(--blue)}
+.nyc-marathon .kicker {font:650 12px/1.4 Menlo,Consolas,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--blue)}
+.nyc-marathon .hero {color:#f2f0e9;background:var(--navy)}
+.nyc-marathon .hero .kicker {color:#baccd6}
+.nyc-marathon .story strong {color:var(--gold)}
+/* Reserve the intro and credit, then fit a 16:9 replay in the remaining height. */
+.nyc-marathon .feature {max-width:clamp(860px,calc((100svh - 250px) * 16 / 9),100%);margin-inline:auto;padding:30px 0 24px}
+.nyc-marathon .story {display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:5%;margin-bottom:24px}
+.nyc-marathon .story p {font-size:clamp(17px,1.4vw,20px);line-height:1.4;letter-spacing:-.012em}
+.nyc-marathon .story strong {white-space:nowrap}
+.nyc-marathon video {display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101922}
+.nyc-marathon .credit {margin-top:13px;font-size:15px;color:#d1dbdf}
+.nyc-marathon summary {cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:clamp(20px,2.2vw,30px);padding:24px 0;line-height:1.16;letter-spacing:-.03em}
+.nyc-marathon summary::-webkit-details-marker {display:none}
+.nyc-marathon summary::after {content:"+";font-size:1.32em;line-height:1;font-weight:400}
+.nyc-marathon details[open]>summary::after {content:"−"}
+.nyc-marathon .hero summary {font-size:17px;font-weight:550;letter-spacing:0;line-height:1.4;padding:18px 0;border-top:1px solid #ffffff55}
+.nyc-marathon .hero summary:hover, .nyc-marathon .hero summary::after {color:var(--gold)}
+.nyc-marathon .explainer {display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:34px 0 60px}
+.nyc-marathon .explainer h2 {font-size:clamp(25px,2.3vw,35px)}
+.nyc-marathon .explainer h2:not(:first-child), .nyc-marathon .explainer h3 {margin-top:34px}
+.nyc-marathon .explainer p {margin:12px 0;font-size:17px}
+.nyc-marathon .explainer .note {color:#cdd8de;font-size:15px}
+.nyc-marathon table {border-collapse:collapse;width:100%;font-size:16px;text-align:right;font-variant-numeric:tabular-nums;margin-top:1.35em}
+.nyc-marathon th, .nyc-marathon td {padding:10px 0;border-bottom:1px solid #ffffff4d}
+.nyc-marathon th:first-child {text-align:left}
+.nyc-marathon th:last-child, .nyc-marathon td:last-child {white-space:nowrap}
+.nyc-marathon .math {padding-top:8px;font-variant-numeric:tabular-nums}
+.nyc-marathon .math div {display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #ffffff4d}
+.nyc-marathon .math div:last-child {color:var(--gold);font-weight:700}
+.nyc-marathon .chartbox {margin:20px 0}
+.nyc-marathon .yr {display:grid;grid-template-columns:44px 1fr 62px;font:14px/2.15 Menlo,monospace;gap:12px;align-items:center}
+.nyc-marathon .yr b {text-align:right}
+.nyc-marathon .yr div {position:relative;height:7px;background:#ffffff2e}
+.nyc-marathon .yr div:after {content:"";position:absolute;top:-11px;bottom:-11px;left:var(--avg);border-left:2px dotted var(--gold)}
+.nyc-marathon .yr i {display:block;background:#e6eae8;height:100%}
+.nyc-marathon #calendar {--paper:#11161c;--ink:#edf1f4;--grey:#b6c1cc;--blue:#9fc5ef;--hot:#f39987;color-scheme:dark;color:var(--ink);background:var(--paper);padding:clamp(40px,4vw,64px) 0 46px}
+.nyc-marathon #calendar .kicker {color:#aebdce}
+.nyc-marathon #calendar h2 {margin:14px 0 17px}
+.nyc-marathon .cal-intro {display:flex;align-items:center;justify-content:space-between;gap:42px}
+/* Share a grid cell so switching call types never moves the chart or controls. */
+.nyc-marathon #outcome-note {color:#e7c99f;display:grid;max-width:65ch;font-size:clamp(18px,1.6vw,22px);line-height:1.42;letter-spacing:-.01em}
+.nyc-marathon #outcome-note p {grid-area:1/1}
+.nyc-marathon #outcome-note p[aria-hidden=true] {visibility:hidden}
+.nyc-marathon .legend {flex:0 0 min(26vw,290px);font-size:13px;font-weight:600}
+.nyc-marathon .legend>div {display:flex;justify-content:space-between}
+.nyc-marathon .ramp {height:10px;margin:6px 0}
+.nyc-marathon .scale {position:relative;font:12px Menlo,monospace;color:var(--grey)}
+.nyc-marathon .scale span:nth-child(2) {position:absolute;left:33.333%;transform:translateX(-50%)}
+.nyc-marathon .explore {margin:26px 0 16px}
+.nyc-marathon .controls {margin-bottom:12px}
+.nyc-marathon .outcomes {margin-bottom:15px}
+.nyc-marathon .outcome-buttons {display:flex;align-items:stretch;justify-content:space-between;padding:4px;gap:2px;background:#1e252e;border-radius:8px}
+.nyc-marathon .outcome-buttons button {font-size:clamp(14px,1.18vw,16px);line-height:1.2;letter-spacing:-.01em;font-weight:550;color:#c2ceda;min-height:38px;flex:auto;padding:6px 8px;border-radius:5px;white-space:nowrap}
+.nyc-marathon .outcome-buttons button:hover {color:var(--ink);background:#313d49}
+.nyc-marathon .outcome-buttons button[aria-pressed=true] {color:#15212c;background:#dde5ec}
+.nyc-marathon .outcome-buttons button:focus-visible {outline-color:var(--blue);outline-offset:1px}
+.nyc-marathon .outcome-picker {display:none}
+.nyc-marathon .outcome-picker button {width:44px;height:44px;font:400 30px/1 Arial,sans-serif;color:var(--blue);padding-bottom:4px}
+.nyc-marathon .outcome-picker select {font:600 16px/1.25 "Helvetica Neue",Arial,sans-serif;min-width:0;flex:1;text-align:center;text-align-last:center;background:#263341;border:none;border-radius:5px;color:var(--ink);padding:6px 2px;cursor:pointer}
+.nyc-marathon .toolbar {display:flex;justify-content:space-between;align-items:center;gap:12px}
+.nyc-marathon .modes {display:flex;gap:24px;align-items:center}
+.nyc-marathon .modes button {padding:10px 0 8px;font-size:16px;letter-spacing:-.01em;font-weight:600;border-bottom:3px solid transparent;color:var(--grey)}
+.nyc-marathon .modes button:hover, .nyc-marathon .modes button[aria-pressed=true] {color:var(--blue);border-bottom-color:var(--blue)}
+.nyc-marathon output {display:flex;align-items:baseline;gap:10px;font-size:18px;font-variant-numeric:tabular-nums;line-height:1.25}
+.nyc-marathon output strong {font-size:clamp(27px,2.4vw,36px);color:var(--hot);letter-spacing:-.035em}
+.nyc-marathon output[data-sign=negative] strong {color:var(--blue)}
+.nyc-marathon output[data-sign=neutral] strong {color:var(--ink)}
+.nyc-marathon output span {font-size:15px;color:var(--grey)}
+.nyc-marathon .days {display:grid;grid-template-columns:38px repeat(31,minmax(0,1fr));grid-template-rows:22px repeat(12,clamp(21px,2.35vw,32px));gap:var(--grid-gap);isolation:isolate}
+.nyc-marathon .days span {align-self:center;font:12px Menlo,Consolas,monospace;text-align:center;color:var(--grey)}
+.nyc-marathon .days .month {grid-column:1;grid-row:calc(1 + var(--m));text-align:left;font-weight:bold}
+.nyc-marathon .days .day {grid-column:calc(1 + var(--d));grid-row:1}
+.nyc-marathon .days .date {grid-column:calc(1 + var(--d));grid-row:calc(1 + var(--m));border-radius:2px;min-width:0;min-height:0;position:relative;scroll-margin-block:170px 60px}
+.nyc-marathon .days .date[aria-pressed=true], .nyc-marathon .days .date:focus-visible, .nyc-marathon .days .date.peek {z-index:2;outline:2px solid var(--ink);outline-offset:1px;box-shadow:inset 0 0 0 1px #11161c}
+.nyc-marathon .days .date:focus-visible {outline-width:3px}
+.nyc-marathon .days.looking .date[aria-pressed=true]:not(.peek) {outline:none;box-shadow:none}
+.nyc-marathon .days[data-mode=early] .date:not(.early), .nyc-marathon .days[data-mode=holiday] .date:not(.holiday) {opacity:.17}
+.nyc-marathon .days[data-mode=holiday] .holiday {box-shadow:inset 0 0 0 1px #f2f4f8bb}
+.nyc-marathon .note, .nyc-marathon figcaption {font-size:15px;color:var(--grey);line-height:1.53;max-width:87ch}
+.nyc-marathon .more {padding:48px 0 65px}
+.nyc-marathon .more .kicker {margin-bottom:19px}
+.nyc-marathon .more details {border-top:1px solid var(--rule)}
+.nyc-marathon .more details:last-child {border-bottom:1px solid var(--rule)}
+.nyc-marathon .more summary:hover, .nyc-marathon .more summary:after, .nyc-marathon .more details[open]>summary {color:var(--blue)}
+.nyc-marathon .extra {padding:0 0 28px}
+.nyc-marathon .extra p {max-width:75ch;margin-bottom:18px}
+.nyc-marathon .extra figure {margin:26px 0 8px}
+.nyc-marathon .extra figcaption {margin-top:12px}
+.nyc-marathon .plots {max-width:970px}
+.nyc-marathon .hourly {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:none}
+.nyc-marathon .plots .phone-plot {display:none}
+.nyc-marathon .plots .phone-plot table {font-size:15px}
+.nyc-marathon .plots .phone-plot th, .nyc-marathon .plots .phone-plot td {border-bottom:1px solid var(--rule);white-space:normal;padding:9px 0}
+.nyc-marathon .plots .phone-plot td, .nyc-marathon .plots .phone-plot th:last-child {padding-left:10px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.nyc-marathon .plots .phone-plot th {font-weight:550}
+.nyc-marathon .chart {display:block;width:100%;max-width:900px;height:auto}
+.nyc-marathon .chart .m {font-family:Menlo,monospace}
+.nyc-marathon .chart text[fill="#9A9995"], .nyc-marathon .chart text[fill="#6F6E6B"] {fill:var(--grey)}
+.nyc-marathon .chart [stroke="#E4572E"] {stroke:#ad553d}
+.nyc-marathon .chart [fill="#E4572E"]:not(text) {fill:#ad553d}
+.nyc-marathon .chart text[fill="#E4572E"] {fill:var(--hot)}
+.nyc-marathon footer {color:#f2f0e9;background:#172835;padding:42px 0}
+.nyc-marathon footer a {font-weight:600;font-size:20px}
+.nyc-marathon footer p {margin-top:10px;font-size:15px;color:#c7d1d8}
+@media(max-width:1100px){
+.nyc-marathon .outcome-buttons {display:none}
+.nyc-marathon .outcome-picker {display:flex;background:#1e252e;border-radius:6px;max-width:390px}
+}
+@media(max-width:940px){
+.nyc-marathon .feature {padding-top:24px}
+.nyc-marathon .story {gap:4%}
+.nyc-marathon .kicker {font-size:11px}
+.nyc-marathon .cal-intro {gap:25px}
+.nyc-marathon .days {--grid-gap:2px}
+.nyc-marathon .modes {gap:18px}
+.nyc-marathon output {gap:7px}
+}
+@media(min-width:781px) and (max-height:750px){
+.nyc-marathon .feature {padding-top:18px;max-width:clamp(780px,calc((100svh - 220px) * 16 / 9),100%)}
+.nyc-marathon .story {margin-bottom:15px}
+.nyc-marathon h1 {font-size:clamp(34px,3.85vw,47px)}
+.nyc-marathon .story p {font-size:17px}
+}
+@media(max-width:780px){
+.nyc-marathon .mark {height:30px}
+.nyc-marathon header {padding:14px 0}
+.nyc-marathon nav {font-size:14px;gap:18px}
+.nyc-marathon .kicker {font-size:10px}
+.nyc-marathon .feature {padding:28px 0 21px}
+.nyc-marathon .story {display:block;margin-bottom:20px}
+.nyc-marathon .story h1 {font-size:clamp(32px,10.55vw,58px);margin:12px 0 14px}
+.nyc-marathon .story p {font-size:18px;max-width:50ch}
+.nyc-marathon .story strong {white-space:nowrap}
+.nyc-marathon .feature figure {margin-inline:-5.55555%}
+.nyc-marathon .credit {font-size:14px;margin:10px 5% 0}
+.nyc-marathon .hero summary {font-size:15px;gap:20px;padding:16px 0}
+.nyc-marathon .explainer {display:block;padding:12px 0 24px}
+.nyc-marathon .explainer p {font-size:16px}
+.nyc-marathon .explainer>div+div {margin-top:34px}
+.nyc-marathon table {font-size:clamp(12px,3.5vw,16px)}
+.nyc-marathon .math {font-size:16px}
+.nyc-marathon #calendar {padding:42px 0 35px}
+.nyc-marathon #calendar h2 {margin:12px 0 14px;font-size:clamp(35px,9.2vw,52px)}
+.nyc-marathon .cal-intro {display:block}
+.nyc-marathon .legend {max-width:380px;margin-top:19px}
+.nyc-marathon .explore {margin:12px 0}
+.nyc-marathon .controls {position:sticky;top:0;z-index:4;background:var(--paper);padding:8px 0 9px;margin-bottom:4px}
+.nyc-marathon .outcomes {margin-bottom:4px}
+.nyc-marathon .outcome-picker {max-width:none}
+.nyc-marathon .toolbar {flex-direction:column;align-items:stretch;gap:8px}
+.nyc-marathon .modes {gap:22px}
+.nyc-marathon .modes button {font-size:15px}
+.nyc-marathon output {display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font-size:16px;white-space:nowrap}
+.nyc-marathon output strong {font-size:24px}
+.nyc-marathon output span {font-size:14px;text-align:right}
+.nyc-marathon .days {grid-template-columns:22px repeat(12,minmax(0,1fr));grid-template-rows:21px repeat(31,clamp(22px,6.2vw,28px))}
+.nyc-marathon .days .date {grid-column:calc(1 + var(--m));grid-row:calc(1 + var(--d))}
+.nyc-marathon .days .month {grid-row:1;grid-column:calc(1 + var(--m));text-align:center;font-size:clamp(10px,2.7vw,12px)}
+.nyc-marathon .days .day {grid-row:calc(1 + var(--d));grid-column:1;text-align:left;font-size:11px}
+.nyc-marathon .more {padding:32px 0 40px}
+.nyc-marathon .more summary {font-size:21px;padding:19px 0}
+.nyc-marathon .extra p {font-size:17px}
+.nyc-marathon .hourly {display:grid;grid-template-columns:minmax(0,1fr);gap:26px;max-width:410px}
+.nyc-marathon .plots .phone-plot {display:block;max-width:480px}
+.nyc-marathon .plots .desk-plot {display:none}
+.nyc-marathon footer {padding:28px 0}
+.nyc-marathon footer a {font-size:17px}
+.nyc-marathon footer p {font-size:14px}
+}
+@media(max-width:385px){
+.nyc-marathon nav {font-size:13px;gap:14px}
+.nyc-marathon .mark {height:27px}
+.nyc-marathon .story p, .nyc-marathon #outcome-note {font-size:16px}
+.nyc-marathon .modes {gap:14px}
+.nyc-marathon output {font-size:14px}
+.nyc-marathon output strong {font-size:21px}
+.nyc-marathon output span {font-size:12px}
+.nyc-marathon .modes button {font-size:14px}
+}
+/* nyc-marathon: end */
+
+/* gallery: start */
+.viz-library,.viz-library #page-wrapper {background:#f5f4f0;color:#192a36}
+.viz-library #header {color:#192a36}
+.viz-library #gallery {width:min(1180px,90%);margin-inline:auto;padding:clamp(38px,4.7vw,76px) 0 clamp(72px,7vw,110px);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.viz-library #gallery h1,.viz-library #gallery h2 {font-family:inherit;color:inherit;letter-spacing:-.05em;text-transform:none;font-weight:750;line-height:1.06;border:none;padding:0}
+.viz-library #gallery h1 {font-size:clamp(41px,5.7vw,78px);margin:0 0 clamp(26px,3vw,44px)}
+.viz-library .gallery-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,4.5vw,68px) 3.5%}
+.viz-library #gallery .gallery-entry {display:block;color:inherit!important;text-decoration:none;border:0}
+.viz-library .gallery-entry img {display:block;width:100%;height:auto;aspect-ratio:16/9;outline:1px solid #283d521c;outline-offset:-1px}
+.viz-library .gallery-meta {display:flex;justify-content:space-between;align-items:center;gap:6px;line-height:1.4;margin:21px 0 12px;color:#456175;font:600 clamp(11px,1vw,13px)/1.4 Menlo,Consolas,monospace;letter-spacing:.035em;text-transform:uppercase}
+.viz-library .runtime {display:flex;align-items:center;gap:7px;white-space:nowrap}
+.viz-library .runtime::before {content:"";border:5px solid transparent;border-left:8px solid currentColor;border-right:0}
+.viz-library #gallery h2 {font-size:clamp(26px,2.65vw,38px);margin:0 0 12px;display:flex;justify-content:space-between;gap:16px}
+.viz-library #gallery h2::after {content:"→";font-weight:400;font-family:Arial,sans-serif;letter-spacing:0;color:#345b77}
+.viz-library #gallery p {color:#384e5b;margin:0;font-size:clamp(16px,1.45vw,20px);line-height:1.47;letter-spacing:-.008em;font-weight:400;text-wrap:pretty}
+.viz-library .gallery-credit {display:block;margin-top:15px;color:#415d70;font-size:13px;font-weight:650;letter-spacing:.03em}
+.viz-library #gallery .gallery-entry:hover h2,.viz-library #gallery .gallery-entry:focus-visible h2 {color:#8c1d40}
+.viz-library #gallery .gallery-entry:focus-visible {outline:3px solid #315876;outline-offset:8px}
+@media(min-width:800px){
+.viz-library #gallery .gallery-entry:only-child {grid-column:1/-1;display:grid;grid-template-columns:60% 1fr;gap:0 4%;align-content:center;grid-template-rows:1fr auto auto 1fr}
+.viz-library .gallery-entry:only-child img {grid-area:1/1/5;align-self:center}
+.viz-library .gallery-entry:only-child .gallery-meta {align-self:end;margin-top:0}
+}
+@media(max-width:760px){
+.viz-library .gallery-list {grid-template-columns:1fr}
+.viz-library .gallery-meta {margin:16px 0 8px}
+.viz-library #gallery h2 {font-size:clamp(26px,6.4vw,36px);margin-bottom:9px}
+.viz-library .gallery-credit {margin-top:10px}
+}
+@media(max-width:380px){
+.viz-library .gallery-meta {font-size:10px;letter-spacing:0}
+}
+/* gallery: end */
